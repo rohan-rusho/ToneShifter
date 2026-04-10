@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ToneShifter</string>
+    <string name="privacy_policy_content">Privacy Policy\n\nAt ToneShifter, we value your privacy. We do not store your original or rewritten text on our servers. All processing is done via the Gemini API, and history is saved locally on your device. We do not share your personal data with third parties.</string>
+    <string name="terms_of_service_content">Terms of Service\n\nBy using ToneShifter, you agree to use the AI-generated content responsibly. The service is provided \"as is\" without any warranties. Users are responsible for the final output and its impact in professional or personal contexts.</string>
+    <string name="contact_support_content">Contact Support\n\nNeed help? Have suggestions? Feel free to reach out to us at:\n\nEmail: support@toneshifter.app\nWebsite: www.toneshifter.app\n\nWe typically respond within 24–48 hours.</string>
+
+    <!-- Dashboard Strings -->
+    <string name="max_tones_reached">Max 3 tones allowed</string>
+    <string name="rewrite_text">Rewrite Text</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="saved_to_collection">Saved to collection</string>
+    <string name="share_via">Share via</string>
+    <string name="rewritten_text_label">Rewritten Text</string>
+
+    <!-- Settings Strings -->
+    <string name="confirm_clear_history_title">Clear History</string>
+    <string name="confirm_clear_history_msg">Are you sure you want to clear your history? Saved items will be kept.</string>
+    <string name="confirm_delete_all_title">Delete All Data</string>
+    <string name="confirm_delete_all_msg">This will permanently delete all history and saved items. This action cannot be undone.</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="all_data_deleted">All data deleted</string>
+    <string name="label_delete">Delete</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="title_privacy_policy">Privacy Policy</string>
+    <string name="title_terms_of_service">Terms of Service</string>
+    <string name="title_contact_support">Contact Support</string>
+</resources>
